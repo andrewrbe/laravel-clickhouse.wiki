@@ -1,1 +1,2 @@
-Welcome to the laravel-clickhouse wiki!
+* Welcome to the laravel-clickhouse wiki!
+🤭
